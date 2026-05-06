@@ -1,26 +1,19 @@
 {
   "expo": {
-    "name": "Fake News Detector",
+    "name": "fake-news-detector",
     "slug": "fake-news-detector",
     "version": "1.0.0",
     "orientation": "portrait",
-
-    "icon": "./assets/icon.png",
-
-    "userInterfaceStyle": "light",
-
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "cover",
-      "backgroundColor": "#0f172a"
-    },
-
+    "platforms": [
+      "android"
+    ],
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
-        "backgroundColor": "#0f172a"
-      },
-      "usesCleartextTraffic": true
+      "package": "com.noman.fakenewsdetector"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "11c2c496-18db-422b-bee8-03be28c46fcd"
+      }
     }
   }
 }

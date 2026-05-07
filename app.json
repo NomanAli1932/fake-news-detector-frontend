@@ -7,14 +7,21 @@
     "platforms": [
       "android"
     ],
+
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+
     "android": {
       "package": "com.noman.fakenewsdetector"
     },
+
     "extra": {
       "eas": {
         "projectId": "11c2c496-18db-422b-bee8-03be28c46fcd"
       }
     },
+
     "plugins": [
       "expo-font"
     ]

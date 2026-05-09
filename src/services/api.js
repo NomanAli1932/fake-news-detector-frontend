@@ -1,6 +1,5 @@
 // src/services/api.js
-const API_BASE_URL = "https://fake-news-detector-api-production-afa2.up.railway.app";   // ← Put your Render URL here
-
+const API_BASE_URL = "https://fake-news-detector-api-production-cb89.up.railway.app";   // ← Put your Render URL here
 export const predictNews = async (text) => {
   try {
     const response = await fetch(`${API_BASE_URL}/predict`, {
